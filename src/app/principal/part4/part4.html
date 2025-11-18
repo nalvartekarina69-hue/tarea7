@@ -1,0 +1,19 @@
+<div class="relative w-full flex flex-col items-center overflow-hidden mx-20">
+
+  <h1 class="text-red-500 font-bold text-[100px] text-center uppercase text-nowrap py-50">
+   @for (item of items; track $index) {
+    {{item}}*
+   }</h1>
+
+    <div class="flex flex-row justify-between w-full uppercase font-bold text-lg p-5">
+      @for (item of items2; track $index) {
+        <h2 class="text-white">{{item}}</h2>
+      }
+    </div>
+  <div class="flex w-full absolute inset-0 -z-10">
+    <img class="w-1/2 h-200 "
+      src="https://i.blogs.es/ba3ade/pecas-edit/840_560.jpg">
+    <img class="w-1/2 h-200"
+      src="https://www.laroche-posay.es/-/media/project/loreal/brand-sites/lrp/emea/es/articles/sun-protection/sun-article/pecas-en-la-cara-y-sus-cuidados_3.jpg?cx=0.4&amp;ch=600&amp;cy=0.46&amp;cw=600&hash=126358754481D511F59C8C5C0892EBEF">
+  </div>
+</div>

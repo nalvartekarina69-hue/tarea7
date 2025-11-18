@@ -1,0 +1,36 @@
+<div class="p-10">
+  <button class="text-red-600 border-1  text-4xl w-full border-gray-700 rounded-full p-2">Stay in the know</button>
+  <hr class=" text-[#A5AFAF] m-auto my-10 ">
+  <div class="grid grid-cols-2 w-full">
+    <div class="grid grid-cols-2">
+      @for (item of items; track $index) {
+      <a class="capitalize text-red-600">{{item}}</a>
+      }
+    </div>
+    <div class="grid grid-cols-2">
+      <div class="flex flex-col">
+        @for (item of lista; track $index) {
+        <a class="text-red-600"><i class="{{item.icon}}" style="color: red;"></i>{{item.name}}</a>
+        }
+      </div>
+
+      <div class="text-red-600 justify-self-end">
+        <h1> 2023 VITAPRO*<br> Wellnes Centers</h1>
+      </div>
+    </div>
+
+  </div>
+
+  <h1 class="text-red-600 text-center text-2xl uppercase">Vitapro *</h1>
+  <div class="flex flex-row items-center justify-between">
+    <h1 class="text-center text-2xl uppercase">Vitapro *</h1>
+    <div class="flex flex-row gap-4 capitalize py-10">
+      @for (item of items2; track $index) {
+      <h2 class="">{{item}}</h2>
+      }
+    </div>
+    <h1 class="text-center  uppercase">$/USD </h1>
+    <h1 class="text-center  uppercase">Login </h1>
+  </div>
+
+</div>

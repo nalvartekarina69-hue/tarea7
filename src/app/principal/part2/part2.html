@@ -1,0 +1,32 @@
+<div class="px-20 flex flex-col">
+  <div class="flex flex-row justify-between py-5">
+    <h2>See the collection </h2>
+    <h2>Read Detale <i class="fa-solid fa-arrow-up"></i></h2>
+  </div>
+  <div class="flex flex-row ">
+    <img [src]="imagenActual()" [alt]="'Imagen ' + (indexActual() + 1)"
+        class="w-2/5 rounded-xl  transition-opacity duration-500"
+      />
+    <div class="w-1/3 p-5 flex flex-col gap-4 justify-between">
+      <h1 class="text-5xl"> New limited <br> summer collection</h1>
+      <p class="text-[#A5AFAF]">Don't let fatigue or lack of energy hinder your summer adventures. Our vitamins are specifically designed to support your body during summer escapades. They contain natural ingredients that provide the optimal dose of vitamins and minerals</p>
+      <div class=" flex flex-row">
+
+      <button
+          (click)="prevImage()"
+          [disabled]="arrayImagenes.length <= 1"
+          class="border-[#A5AFAF] border-2 w-30 p-2 rounded-full text-[#A5AFAF]">
+          Previus
+        </button>
+         <!-- Botón siguiente -->
+         <button
+         (click)="nextImage()"
+         [disabled]="arrayImagenes.length <= 1"
+         class="border-2 w-30 p-2 rounded-full">
+         Next
+        </button></div>
+    </div>
+  </div>
+
+
+</div>
